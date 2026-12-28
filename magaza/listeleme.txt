@@ -1,0 +1,53 @@
+YouTube Ad Blocker
+Sürüm 1.0.1
+Dil Türkçe
+Kategori Araçlar (Tools)
+Ana sayfa https://github.com/otontas11/Youtube_ad_block
+Destek https://github.com/otontas11/Youtube_ad_block/issues
+Gizlilik politikası https://github.com/otontas11/Youtube_ad_block/blob/main/PRIVACY.md
+
+MAĞAZA AÇIKLAMASI
+
+YouTube Ad Blocker, video izlerken karşınıza çıkan reklamları azaltır. Reklamı atlama düğmesi kullanılabilir olduğunda otomatik olarak tıklar. Düğmenin etkinleşmesini beklerken reklamın sesini ve görüntüsünü geçici olarak kapatır. Kısa reklamları hızlandırmayı dener.
+
+• Bilinen reklam isteklerini süzer.
+• Ana sayfadaki, arama sonuçlarındaki ve video sayfasındaki reklam kartlarını gizler.
+• Reklam sona erdiğinde önceki ses ve hız ayarlarını geri yükler.
+
+Kurulumdan sonra açık YouTube sekmelerini yenileyin. Eklenti ilk kurulumda açıktır. Chrome'un Uzantılar menüsünden YouTube Ad Blocker'ı seçerek istediğiniz zaman kapatabilirsiniz. Değişikliğin uygulanması için açık sekmeleri yenileyin.
+
+Filtreleme tarayıcınızda gerçekleşir. Eklenti izleme geçmişinizi kaydetmez. Yalnızca açık veya kapalı tercihinizi cihazınızda saklar.
+
+YouTube'un reklam biçimleri değişebildiği için bazı reklamlar görünebilir. İçerik üreticisinin videoya eklediği sponsor anlatımları atlanmaz.
+
+Bu bağımsız eklentinin Google veya YouTube ile resmî bir bağlantısı yoktur.
+
+TEK AMAÇ
+
+YouTube'un web sayfalarında ve gömülü oynatıcılarında reklam isteklerini süzerek, reklam öğelerini gizleyerek ve atlama düğmesini kullanarak reklam kesintilerini azaltmak.
+
+İZİNLER
+
+declarativeNetRequest
+Chrome'un paketle gelen sabit kuralları uygulayarak YouTube kaynaklı belirli reklam isteklerini engellemesini sağlar. Ana sayfa gezintileri ve normal video akışları engellenmez. Ayar kapatıldığında kural kümesi devre dışı bırakılır.
+
+scripting
+Kullanıcının seçimine göre yerel JavaScript ve CSS dosyalarını sayfa açılırken kaydeder veya devreden çıkarır. MAIN betiği oynatıcı yanıtlarındaki reklam alanlarını ayıklar. ISOLATED betiği reklam atlama düğmesini ve geçici ses ve hız değişikliklerini yönetir.
+
+storage
+Kullanıcının açık veya kapalı tercihini yalnızca chrome.storage.local içinde saklayarak tarayıcı yeniden başlatıldığında korur.
+
+Site erişimi
+www.youtube.com ve m.youtube.com üzerindeki sayfalara ve www.youtube-nocookie.com alanındaki gömülü oynatıcılara yerel betikleri eklemek, reklamları algılamak ve gerektiğinde etkin YouTube sekmesini yenileme seçeneği sunmak için gerekir.
+
+UZAK KOD
+
+Hayır. Tüm JavaScript, CSS ve ağ kuralları uzantı paketinde bulunur. Uzaktan kod yüklenmez veya çalıştırılmaz.
+
+VERİ İŞLEME
+
+YouTube sayfa içeriği, oynatıcı yanıtları, reklam göstergeleri ve ilgili site adresi yalnızca tarayıcıda işlenir. Yalnızca açma kapama tercihi yerelde saklanır. Geliştiriciye veya üçüncü kişilere veri aktarımı yoktur.
+
+İNCELEME TALİMATLARI
+
+Hesap veya abonelik gerekmez. Kurulumdan sonra bir YouTube video sayfasını açın veya yenileyin. Uzantı menüsünde “Açık” yazdığını doğrulayın. Reklam atlama düğmesi etkinleşirse uzantı otomatik tıklar. Bir reklamın görünmesi bölgeye ve oturuma bağlıdır. Anahtarı kapatıp sekmeyi yenileyin. Eklentiyi yeniden açarak aynı işlemi tekrarlayın.

@@ -31,12 +31,12 @@ header { position: relative; background: var(--sky); }
 .coast { display: block; width: 100%; }
 .brand {
   position: absolute;
-  top: 18px;
+  top: 14px;
   left: 20px;
   display: flex;
   align-items: center;
   gap: 9px;
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 750;
   letter-spacing: -.6px;
 }

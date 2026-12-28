@@ -1,19 +1,19 @@
-Sade İzle 1.0.0
-YouTube için kişisel Chrome eklentisi
+YouTube Ad Blocker 1.0.1
+YouTube için bağımsız Chrome eklentisi
 
 KURULUM
 
-1. Masaüstündeki SadeIzle klasörünü açın. ZIP kopyasını kullanıyorsanız önce arşivi çıkarın.
+1. Projedeki eklenti klasörünü bulun. Mağaza ZIP dosyasını kullanıyorsanız arşivi kalıcı bir klasöre çıkarın.
 2. Chrome’un adres çubuğuna chrome://extensions yazıp Enter’a basın.
 3. Sağ üstteki “Geliştirici modu” seçeneğini açın.
-4. “Paketlenmemiş öğe yükle” düğmesine basın ve SadeIzle içindeki eklenti klasörünü seçin. Bu klasörde manifest.json bulunur.
+4. “Paketlenmemiş öğe yükle” düğmesine basın ve manifest.json dosyasının bulunduğu klasörü seçin.
 5. Açık YouTube sekmelerini ⌘R ile yenileyin. Eklenti ilk kurulumda açıktır.
 
 Chrome dosyaları bu klasörden okur. Eklenti kurulu kaldığı sürece seçtiğiniz klasörü taşımayın veya silmeyin.
 
 KULLANIM
 
-Chrome’un Uzantılar menüsünden Sade İzle’yi açın. Reklam engellemeyi tek düğmeyle açıp kapatabilirsiniz. Değişikliğin açık sekmelerde uygulanması için YouTube’u yenileyin. Oynatma sorunu yaşarsanız önce eklentiyi kapatıp sayfayı yenileyin.
+Chrome’un Uzantılar menüsünden YouTube Ad Blocker’ı açın. Reklam engellemeyi tek düğmeyle açıp kapatabilirsiniz. Değişikliğin açık sekmelerde uygulanması için YouTube’u yenileyin. Oynatma sorunu yaşarsanız önce eklentiyi kapatıp sayfayı yenileyin.
 
 KAPSAM VE GİZLİLİK
 
@@ -25,4 +25,4 @@ Chrome, ağ kuralları için geniş kapsamlı bir engelleme uyarısı gösterebi
 
 KALDIRMA
 
-chrome://extensions sayfasında Sade İzle kartındaki “Kaldır” düğmesine basın ve açık YouTube sayfalarını yenileyin.
+chrome://extensions sayfasında YouTube Ad Blocker kartındaki “Kaldır” düğmesine basın ve açık YouTube sayfalarını yenileyin.

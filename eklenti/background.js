@@ -53,7 +53,7 @@ async function configure(next, update) {
 let pending = Promise.resolve();
 function queue(next, update = false) {
   pending = pending.then(() => configure(next, update)).catch(error => {
-    console.error('Sade İzle ayarları uygulanamadı.', error);
+    console.error('YouTube Ad Blocker ayarları uygulanamadı.', error);
     return { error: true };
   });
   return pending;

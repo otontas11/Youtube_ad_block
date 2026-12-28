@@ -19,8 +19,10 @@ async function run() {
     const popup = await context.newPage();
     await popup.goto('chrome-extension://' + id + '/popup.html');
     await popup.locator('body[data-enabled="true"]').waitFor();
+    assert.equal(await popup.title(), 'YouTube Ad Blocker');
+    assert.equal(await popup.locator('.brand').innerText(), await popup.evaluate(() => chrome.runtime.getManifest().name));
     assert.equal(await popup.locator('#status').textContent(), 'Açık');
-    if (process.env.SADE_TMP) await popup.locator('body').screenshot({ path: path.join(process.env.SADE_TMP, 'on.png') });
+    if (process.env.SADE_TMP) await popup.locator('body').screenshot({ animations: 'disabled', path: path.join(process.env.SADE_TMP, 'on.png') });
     console.log('OK: Chrome loaded extension and popup');
 
     const outcomes = await popup.evaluate(async () => {
@@ -69,7 +71,7 @@ async function run() {
     assert.equal(await tab.locator('ytd-ad-slot-renderer').isVisible(), true);
     await popup.locator('#switch').click();
     await popup.locator('body[data-enabled="false"]').waitFor();
-    if (process.env.SADE_TMP) await popup.locator('body').screenshot({ path: path.join(process.env.SADE_TMP, 'off.png') });
+    if (process.env.SADE_TMP) await popup.locator('body').screenshot({ animations: 'disabled', path: path.join(process.env.SADE_TMP, 'off.png') });
     assert.deepEqual(await popup.evaluate(() => chrome.scripting.getRegisteredContentScripts()), []);
     assert.deepEqual(await popup.evaluate(() => chrome.declarativeNetRequest.getEnabledRulesets()), []);
     await tab.goto('https://www.youtube.com/watch?v=sade-test');
