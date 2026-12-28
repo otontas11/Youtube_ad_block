@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Sade İzle • Yerel oynatıcı testi</title>
+  <link href="../eklenti/ads.css" rel="stylesheet">
+  <style>
+    body { margin: 40px auto; max-width: 780px; padding: 0 20px; color: #10392e; font: 16px/1.5 system-ui; }
+    h1 { font-size: 22px; }
+    #result { font-weight: 600; }
+    #result[data-ok="false"] { color: #982847; }
+    #fixture { position: absolute; left: -1500px; top: 0; width: 450px; }
+  </style>
+  <script src="../eklenti/player-data.js"></script>
+  <script src="../eklenti/player.js"></script>
+</head>
+<body>
+  <h1>Sade İzle • Yerel oynatıcı testi</h1>
+  <p>Bu sayfa örnek verilerle çalışır ve YouTube’a bağlanmaz.</p>
+  <p id="result">Kontroller sürüyor…</p>
+  <ol id="checks"></ol>
+  <div id="fixture" aria-hidden="false">
+    <div id="movie_player" class="html5-video-player">
+      <div class="html5-video-container"><video></video></div>
+      <button class="ytp-skip-ad-button" disabled>Atla</button>
+      <button class="ytp-next-button">Sonraki</button>
+      <a href="#hatali" class="ytp-ad-skip-button">Bağlantı</a>
+    </div>
+    <ytd-rich-item-renderer id="ad"><ytd-ad-slot-renderer>Reklam</ytd-ad-slot-renderer></ytd-rich-item-renderer>
+    <ytd-rich-item-renderer id="regular">Normal video</ytd-rich-item-renderer>
+  </div>
+  <script>var ytInitialPlayerResponse = {videoDetails: {title: 'örnek'}, playerAds: [1], adPlacements: [2], adSlots: [3]};</script>
+  <script src="oynatici.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+/* Keep the skip button and the player controls usable. */
+:is(#movie_player, #shorts-player, .html5-video-player):is(.ad-showing, .ad-interrupting)
+  :is(video, .ytp-ad-image, .ytp-ad-overlay-image, .ytp-ad-action-interstitial-background-container) {
+  opacity: 0 !important;
+}
+
+:is(#movie_player, #shorts-player, .html5-video-player):is(.ad-showing, .ad-interrupting)
+  .html5-video-container::after {
+  content: "Reklam geçiliyor…";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  background: #121a20;
+  color: #dce6e9;
+  font: 500 15px/1.4 system-ui, sans-serif;
+  pointer-events: none;
+}
+
+/* Home, search, related videos, Shorts, mobile and in-player banners. */
+ytd-ad-slot-renderer,
+ytm-ad-slot-renderer,
+ytd-display-ad-renderer,
+ytd-in-feed-ad-layout-renderer,
+ytd-action-companion-ad-renderer,
+ytd-companion-slot-renderer,
+ytd-promoted-sparkles-web-renderer,
+ytd-promoted-sparkles-text-search-renderer,
+ytd-promoted-video-renderer,
+ytd-search-pyv-renderer,
+ytd-video-masthead-ad-v3-renderer,
+ytd-player-legacy-desktop-watch-ads-renderer,
+ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"],
+ytm-promoted-sparkles-web-renderer,
+ytm-companion-ad-renderer,
+yt-ad-slot-renderer,
+ad-slot-renderer,
+#player-ads,
+#masthead-ad,
+#panels #ads,
+.ytp-ad-overlay-container,
+.ytp-ad-overlay-slot,
+.ytp-ad-image-overlay,
+.ytp-visit-advertiser-link,
+.ytp-ad-visit-advertiser-button,
+.ytp-ad-action-interstitial-instream-info,
+.ytp-ad-player-overlay-instream-info {
+  display: none !important;
+}
+
+/* Remove only the ad's individual tile, never a whole row of recommendations. */
+:is(ytd-rich-item-renderer, ytd-reel-video-renderer, ytm-rich-item-renderer):has(
+  ytd-ad-slot-renderer, ytm-ad-slot-renderer, ytd-in-feed-ad-layout-renderer, ytd-display-ad-renderer
+) {
+  display: none !important;
+}

@@ -1,0 +1,96 @@
+* { box-sizing: border-box; }
+
+body {
+  --ink: #0c332f;
+  --accent: #08775f;
+  --sky: #cff4e7;
+  --sun: #ffce69;
+  --far: #93ccb6;
+  --middle: #54ac98;
+  --near: #176155;
+  --water: #80d8c2;
+  --shine: #edfff5;
+  margin: 0;
+  width: 336px;
+  background: #fcfefa;
+  color: var(--ink);
+  font: 14px/1.45 system-ui, sans-serif;
+}
+body[data-enabled="false"] {
+  --ink: #283546;
+  --accent: #59687a;
+  --sky: #e3e9f1;
+  --sun: #fef9ec;
+  --far: #b8c8dc;
+  --middle: #8196b3;
+  --near: #485c75;
+  --water: #b9cde9;
+  --shine: #e9f1ff;
+}
+header { position: relative; background: var(--sky); }
+.coast { display: block; width: 100%; }
+.brand {
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 18px;
+  font-weight: 750;
+  letter-spacing: -.6px;
+}
+main { padding: 19px 21px 21px; }
+.row { display: flex; align-items: center; justify-content: space-between; }
+h1 { margin: 0; font-size: 18px; font-weight: 700; letter-spacing: -.45px; }
+p { margin: 0; font-size: 13px; color: #465956; }
+#status { font-weight: 650; color: var(--accent); margin-top: 2px; }
+#info, #change { margin-top: 14px; border-top: 1px solid #e0e9e4; padding-top: 13px; }
+#error { margin-top: 12px; color: #aa282b; }
+button {
+  cursor: pointer;
+  background: none;
+  color: inherit;
+  border: 0;
+  padding: 0;
+  font: inherit;
+}
+button:disabled { opacity: .55; cursor: progress; }
+button:focus-visible { outline: 3px solid #287beb; outline-offset: 4px; }
+#switch {
+  width: 52px;
+  height: 30px;
+  padding: 4px;
+  border-radius: 20px;
+  background: #76848e;
+}
+#switch::before {
+  content: "";
+  display: block;
+  width: 22px;
+  height: 22px;
+  border-radius: 100%;
+  background: white;
+  box-shadow: 0 1px 3px #00261840;
+}
+#switch[aria-checked="true"] { background: var(--accent); }
+#switch[aria-checked="true"]::before { transform: translateX(22px); }
+#refresh:not([hidden]) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  margin-top: 12px;
+  background: var(--ink);
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 10px;
+  width: 100%;
+  padding: 11px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #switch, header { transition: background .2s; }
+  #switch::before { transition: transform .2s; }
+  .coast * { transition: fill .25s; }
+}
